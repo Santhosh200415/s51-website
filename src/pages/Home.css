@@ -1,0 +1,371 @@
+:root{
+  --primary:#ff6b00;
+  --primary-light:#ff8c42;
+  --dark:#111111;
+  --text:#222222;
+  --gray:#666666;
+  --light:#fff8f3;
+  --white:#ffffff;
+}
+
+/* =========================
+HOME HERO PREMIUM
+========================= */
+
+.home-hero{
+  position:relative;
+  min-height:100vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+
+  padding:160px 8% 120px;
+
+  background:
+  linear-gradient(
+    rgba(17,17,17,.72),
+    rgba(17,17,17,.72)
+  ),
+  url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=2000");
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+
+.home-hero span{
+  display:block;
+  color:#ff8c42;
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:25px;
+}
+
+.home-hero h1{
+  font-size:clamp(3.5rem,7vw,7rem);
+  line-height:.9;
+  font-weight:800;
+  max-width:1000px;
+  color:white;
+  margin-top:20px;
+  margin-bottom:35px;
+}
+
+.home-hero p{
+  max-width:700px;
+  font-size:1.15rem;
+  color:rgba(255,255,255,.9);
+  line-height:2;
+}
+
+/* =========================
+INTRO
+========================= */
+
+.intro-section{
+  background:var(--primary);
+  color:white;
+  padding:180px 8%;
+  display:grid;
+  grid-template-columns:220px 1fr;
+  gap:100px;
+}
+
+.intro-left{
+  position:sticky;
+  top:120px;
+  height:fit-content;
+}
+
+.intro-left span{
+  color:#ffd7bf;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-size:13px;
+}
+
+.intro-right h2{
+  font-size:clamp(3rem,6vw,5rem);
+  line-height:1;
+  max-width:900px;
+  color:white;
+}
+
+.intro-right p{
+  color:rgba(255,255,255,.9);
+  max-width:700px;
+  line-height:2;
+  margin-top:25px;
+  font-size:1.05rem;
+}
+
+/* =========================
+SERVICES
+========================= */
+
+.services-section{
+  padding:180px 8%;
+  background:white;
+}
+
+/* =========================
+THINKING
+========================= */
+
+.thinking-section{
+  padding:160px 8%;
+  background:white;
+  text-align:center;
+}
+
+.thinking-section span{
+  color:var(--primary);
+  text-transform:uppercase;
+  letter-spacing:2px;
+}
+
+.thinking-section h2{
+  font-size:4rem;
+  margin:20px 0 90px;
+  color:var(--dark);
+}
+
+.thinking-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+
+.thinking-grid div{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  border:1px solid #ffe1d0;
+  transition:.3s;
+  text-align:left;
+}
+
+.thinking-grid div:hover{
+  transform:translateY(-8px);
+  box-shadow:0 20px 40px rgba(255,107,0,.1);
+}
+
+.thinking-grid h3{
+  color:var(--dark);
+  font-size:2rem;
+  margin-bottom:20px;
+}
+
+.thinking-grid p{
+  color:var(--gray);
+  line-height:1.8;
+}
+
+/* =========================
+VALUE
+========================= */
+
+.value-section{
+  padding:180px 8%;
+  background:var(--light);
+}
+
+.value-section span{
+  color:var(--primary);
+  text-transform:uppercase;
+  letter-spacing:2px;
+}
+
+.value-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:30px;
+  margin-top:60px;
+}
+
+.value-grid div{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  border-top:4px solid var(--primary);
+  transition:.3s;
+}
+
+.value-grid div:hover{
+  transform:translateY(-6px);
+  box-shadow:0 15px 40px rgba(255,107,0,.1);
+}
+
+.value-grid h3{
+  color:var(--dark);
+  font-size:1.8rem;
+  margin-bottom:15px;
+}
+
+.value-grid p{
+  color:var(--gray);
+  line-height:1.8;
+}
+
+/* =========================
+PERSPECTIVES
+========================= */
+
+.perspectives{
+  padding:180px 8%;
+  background:white;
+}
+
+.perspectives span{
+  display:block;
+  color:var(--primary);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  margin-bottom:20px;
+}
+
+.perspectives h2{
+  font-size:4rem;
+  color:var(--dark);
+  margin-bottom:70px;
+}
+
+.perspective-list div{
+  padding:40px 0;
+  border-top:1px solid #e5e5e5;
+  font-size:1.4rem;
+  line-height:1.8;
+  color:var(--dark);
+  transition:.3s;
+}
+
+.perspective-list div:hover{
+  color:var(--primary);
+  padding-left:20px;
+}
+
+.perspective-list div:last-child{
+  border-bottom:1px solid #e5e5e5;
+}
+
+/* =========================
+CTA
+========================= */
+
+.final-cta{
+  background:linear-gradient(
+    135deg,
+    #ff6b00,
+    #ff8c42
+  );
+  color:white;
+  padding:220px 8%;
+  text-align:center;
+}
+
+.final-cta h2{
+  font-size:clamp(4rem,8vw,8rem);
+  line-height:.95;
+  max-width:1100px;
+  margin:auto;
+}
+
+.final-cta p{
+  margin-top:30px;
+  color:rgba(255,255,255,.9);
+  font-size:1.1rem;
+}
+
+.final-cta button{
+  margin-top:40px;
+  background:white;
+  color:var(--primary);
+  border:none;
+  padding:18px 40px;
+  border-radius:50px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.final-cta button:hover{
+  background:#111;
+  color:white;
+  transform:translateY(-4px);
+}
+
+/* =========================
+TABLET
+========================= */
+
+@media(max-width:992px){
+
+  .thinking-grid,
+  .value-grid{
+    grid-template-columns:1fr;
+  }
+
+  .home-hero h1,
+  .thinking-section h2,
+  .perspectives h2{
+    font-size:3rem;
+  }
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+  .home-hero{
+    min-height:100vh;
+    padding:120px 24px 80px;
+    background-attachment:scroll;
+  }
+
+  .home-hero h1{
+    font-size:3rem;
+    line-height:1;
+  }
+
+  .home-hero p{
+    font-size:1rem;
+  }
+
+  .intro-section{
+    grid-template-columns:1fr;
+    gap:50px;
+    padding:120px 6%;
+  }
+
+  .intro-left{
+    position:relative;
+    top:auto;
+  }
+
+  .intro-right h2{
+    font-size:2.4rem;
+  }
+
+  .thinking-section,
+  .value-section,
+  .perspectives,
+  .final-cta{
+    padding:120px 6%;
+  }
+
+  .thinking-section h2,
+  .perspectives h2,
+  .final-cta h2{
+    font-size:2.4rem;
+  }
+
+  .perspective-list div{
+    font-size:1.1rem;
+  }
+}

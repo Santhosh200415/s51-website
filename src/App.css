@@ -1,0 +1,132 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   ROOT
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, Helvetica Neue, Arial, sans-serif;
+  background: #ffffff;
+  color: #111111;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 400;
+  color: #111;
+}
+
+p {
+  color: #666;
+  line-height: 1.8;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* =========================
+   IMAGES
+========================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+  width: 100%;
+}
+
+/* =========================
+   SELECTION
+========================= */
+
+::selection {
+  background: #111;
+  color: #fff;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fafafa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+@media (max-width: 768px) {
+
+  .cap-hero h1,
+  .work-hero h1,
+  .insight-hero h1 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+  }
+
+  .cap-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project h2,
+  .article h2 {
+    font-size: 1.6rem;
+  }
+}
